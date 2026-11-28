@@ -2,7 +2,7 @@
 
 A lightweight Windows watchdog that monitors one selected executable and restarts it when the process is reliably confirmed to be absent.
 
-![ProcessGuardian main window](assets/mainWindow.png)
+![ProcessGuardian main window](assets/mainWindow.svg)
 
 ProcessGuardian runs in the system tray and provides two editions built from the same codebase. It works offline and is published as a self-contained, single-file application.
 
